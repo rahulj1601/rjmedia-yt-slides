@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Built Jarvis to Run ALL My Content For Me - Slides</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.1/dist/reveal.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.1/dist/theme/black.min.css">
+    <style>
+        :root {
+            --r-background-color: #0a0a0a;
+            --r-main-color: #ffffff;
+            --r-heading-color: #ffffff;
+            --r-link-color: #00ff88;
+        }
+        .reveal { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+        .reveal h1, .reveal h2 { font-weight: 700; text-transform: none; }
+        .reveal h1 { font-size: 2.5em; }
+        .reveal h2 { font-size: 1.8em; color: #00ff88; }
+        .reveal h3 { font-size: 1.4em; color: #888; }
+        .reveal ul { text-align: left; margin-left: 1em; }
+        .reveal li { margin-bottom: 0.5em; }
+        .highlight { color: #00ff88; }
+        .timestamp { color: #666; font-size: 0.6em; position: absolute; bottom: 20px; left: 20px; }
+        .quote { font-style: italic; color: #aaa; border-left: 4px solid #00ff88; padding-left: 1em; }
+        .stat { font-size: 3em; color: #00ff88; font-weight: bold; }
+        .stat-label { font-size: 0.8em; color: #888; }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <!-- Slide 1: Title -->
+            <section>
+                <h1>I Built Jarvis to Run<br><span class="highlight">ALL My Content</span> For Me</h1>
+                <h3>Rahul Jindal - RJ Media</h3>
+            </section>
+
+            <!-- Slide 2: Hook -->
+            <section>
+                <h2>The System</h2>
+                <ul>
+                    <li>LinkedIn posts</li>
+                    <li>YouTube scripts</li>
+                    <li>Newsletters</li>
+                    <li>Skool posts</li>
+                </ul>
+                <p><span class="highlight">3x content output</span> - no extra team, no burnout</p>
+                <div class="timestamp">0:00 - 0:45</div>
+            </section>
+
+            <!-- Slide 3: The Problem -->
+            <section>
+                <h2>Everyone's Using AI to Write Content</h2>
+                <p>But writing is the <span class="highlight">easy</span> part.</p>
+                <p>The hard part is the <strong>system around it</strong>.</p>
+                <div class="timestamp">0:45 - 2:00</div>
+            </section>
+
+            <!-- Slide 4: What Jarvis Actually Does -->
+            <section>
+                <h2>What Jarvis Actually Does</h2>
+                <ul>
+                    <li>Analyse last 30 days of LinkedIn engagement</li>
+                    <li>Pull top 3 hooks</li>
+                    <li>Cross-reference with trending competitor content</li>
+                    <li>Draft 5 post variations</li>
+                    <li>Schedule for optimal times</li>
+                    <li>Alert if engagement drops below baseline</li>
+                </ul>
+                <div class="timestamp">0:45 - 2:00</div>
+            </section>
+
+            <!-- Slide 5: AI Tool vs AI OS -->
+            <section>
+                <h2>Tool vs Operating System</h2>
+                <p class="quote">"AI without context is just a fancy autocomplete.<br>AI with context is a team member who knows your business."</p>
+                <div class="timestamp">2:00 - 2:30</div>
+            </section>
+
+            <!-- Slide 6: Roadmap -->
+            <section>
+                <h2>What You'll Learn</h2>
+                <ol>
+                    <li>The exact architecture behind my content OS</li>
+                    <li>How Jarvis generates a full week of content in <span class="highlight">under 30 minutes</span></li>
+                    <li>MCP integrations - Trello, Beehiiv, LinkedIn, YouTube Analytics</li>
+                    <li>The specific prompts and skills that make it work</li>
+                </ol>
+                <div class="timestamp">2:30 - 3:00</div>
+            </section>
+
+            <!-- Slide 7: Why AI Content Systems Fail -->
+            <section>
+                <h2>Why Most AI Content Systems Fail</h2>
+                <ul>
+                    <li>ChatGPT for one-off posts - no memory, no strategy</li>
+                    <li>Ideas in one place, drafts in another, analytics somewhere else</li>
+                    <li>Disconnected tools = generic output</li>
+                </ul>
+                <p><span class="highlight">Jarvis:</span> Unified context layer</p>
+                <div class="timestamp">3:00 - 5:00</div>
+            </section>
+
+            <!-- Slide 8: Architecture Overview -->
+            <section>
+                <h2>The Architecture</h2>
+                <ul>
+                    <li><strong>Gateway:</strong> Telegram bot routing to 6 specialist agents</li>
+                    <li><strong>Context Layer:</strong> /context folder - business, strategy, brand voice, SOPs</li>
+                    <li><strong>Memory System:</strong> Persistent across sessions</li>
+                    <li><strong>MCP Integrations:</strong> Calendar, Trello, Notion, Apify, Beehiiv, GHL, Stripe</li>
+                    <li><strong>Skills:</strong> Reusable workflows in markdown</li>
+                    <li><strong>Scheduler:</strong> Cron jobs for automated tasks</li>
+                </ul>
+                <div class="timestamp">5:00 - 8:00</div>
+            </section>
+
+            <!-- Slide 9: Key Insight -->
+            <section>
+                <h2>Key Insight</h2>
+                <p class="quote">"Jarvis isn't one AI.<br>It's <span class="highlight">6 specialised agents</span> that know their domain and can call each other when needed."</p>
+                <div class="timestamp">5:00 - 8:00</div>
+            </section>
+
+            <!-- Slide 10: Step 1 -->
+            <section>
+                <h2>Step 1: Idea Generation</h2>
+                <ul>
+                    <li>Weekly content planning runs <span class="highlight">every Saturday</span></li>
+                    <li>Pulls performance data from LinkedIn + YouTube Analytics</li>
+                    <li>Cross-references with strategy priorities</li>
+                    <li>Outputs 7-10 ideas ranked by impact</li>
+                </ul>
+                <div class="timestamp">8:00 - 10:00</div>
+            </section>
+
+            <!-- Slide 11: Step 2 -->
+            <section>
+                <h2>Step 2: Scripting</h2>
+                <ul>
+                    <li>Runs youtube-content skill</li>
+                    <li>Scrapes competitor channels for trending titles/hooks</li>
+                    <li>Generates 7-10 title options</li>
+                    <li>Full script with hook, body, CTAs</li>
+                    <li>5 thumbnail concepts</li>
+                </ul>
+                <p><em>This video's script was co-written with the YouTube agent.</em></p>
+                <div class="timestamp">10:00 - 12:00</div>
+            </section>
+
+            <!-- Slide 12: Step 3 -->
+            <section>
+                <h2>Step 3: Scheduling & Publishing</h2>
+                <ul>
+                    <li>Creates Trello cards with scripts, descriptions, tags</li>
+                    <li>Sets due dates from content calendar</li>
+                    <li>VA picks up from Ready column</li>
+                </ul>
+                <p><span class="highlight">I approve and publish. That's it.</span></p>
+                <div class="timestamp">12:00 - 13:30</div>
+            </section>
+
+            <!-- Slide 13: Step 4 -->
+            <section>
+                <h2>Step 4: Repurposing</h2>
+                <ul>
+                    <li>Wednesday trigger in Morning Intelligence</li>
+                    <li>Top LinkedIn posts convert to newsletter, Skool, tweets</li>
+                    <li>1 long-form = 4-5 platform-specific pieces</li>
+                </ul>
+                <p>No copy-paste. <span class="highlight">Each adapted for the platform.</span></p>
+                <div class="timestamp">13:30 - 15:00</div>
+            </section>
+
+            <!-- Slide 14: Live Demo -->
+            <section>
+                <h2>Live Demo</h2>
+                <ul>
+                    <li>content-plan skill running</li>
+                    <li>Trello board before/after</li>
+                    <li>Generated script walkthrough</li>
+                    <li>Telegram interface</li>
+                </ul>
+                <p class="quote">"4-5 hours of planning now happens in <span class="highlight">under 30 minutes</span>."</p>
+                <div class="timestamp">15:00 - 17:30</div>
+            </section>
+
+            <!-- Slide 15: Results -->
+            <section>
+                <h2>60-Day Results</h2>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1em; text-align: center;">
+                    <div><span class="stat">3x</span><br><span class="stat-label">Content Output</span></div>
+                    <div><span class="stat">30min</span><br><span class="stat-label">Planning Time (was 5hrs)</span></div>
+                    <div><span class="stat">0</span><br><span class="stat-label">Missed Posts</span></div>
+                    <div><span class="stat">40%</span><br><span class="stat-label">Engagement Increase</span></div>
+                </div>
+                <div class="timestamp">17:30 - 19:00</div>
+            </section>
+
+            <!-- Slide 16: How to Build -->
+            <section>
+                <h2>How to Build Your Own</h2>
+                <ol>
+                    <li>Start with <span class="highlight">one workflow</span> (content planning skill)</li>
+                    <li>Build context layer first - brand voice, strategy, SOPs</li>
+                    <li>Add MCP integrations gradually</li>
+                    <li>Iterate - V1 basic, V2 memory, V3 specialist agents</li>
+                </ol>
+                <p><em>Save 2 hours/week. Add another skill. In 30 days, half your content runs itself.</em></p>
+                <div class="timestamp">19:00 - 21:00</div>
+            </section>
+
+            <!-- Slide 17: CTA -->
+            <section>
+                <h2>Want This System?</h2>
+                <p>Book a free intro call</p>
+                <p>I'll walk through your content workflow and show you where an AI OS plugs in.</p>
+                <p><span class="highlight">No pressure. No fluff. Just a clear plan.</span></p>
+                <div class="timestamp">21:00 - 22:00</div>
+            </section>
+
+            <!-- Slide 18: End -->
+            <section>
+                <h1>Subscribe for more AI automation content</h1>
+                <h3>@RahulJindal</h3>
+            </section>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.1/dist/reveal.min.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            controls: true,
+            progress: true,
+            center: true,
+            transition: 'slide'
+        });
+    </script>
+</body>
+</html>

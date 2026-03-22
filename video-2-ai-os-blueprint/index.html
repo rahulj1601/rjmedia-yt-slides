@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How I Built an AI Operating System to Run My Business - Slides</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.1/dist/reveal.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.1/dist/theme/black.min.css">
+    <style>
+        :root {
+            --r-background-color: #0a0a0a;
+            --r-main-color: #ffffff;
+            --r-heading-color: #ffffff;
+            --r-link-color: #00ff88;
+        }
+        .reveal { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+        .reveal h1, .reveal h2 { font-weight: 700; text-transform: none; }
+        .reveal h1 { font-size: 2.5em; }
+        .reveal h2 { font-size: 1.8em; color: #00ff88; }
+        .reveal h3 { font-size: 1.4em; color: #888; }
+        .reveal ul, .reveal ol { text-align: left; margin-left: 1em; }
+        .reveal li { margin-bottom: 0.5em; }
+        .highlight { color: #00ff88; }
+        .timestamp { color: #666; font-size: 0.6em; position: absolute; bottom: 20px; left: 20px; }
+        .quote { font-style: italic; color: #aaa; border-left: 4px solid #00ff88; padding-left: 1em; }
+        .stat { font-size: 2.5em; color: #00ff88; font-weight: bold; }
+        .stat-label { font-size: 0.7em; color: #888; }
+        .layer { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); padding: 0.5em 1em; border-radius: 8px; margin: 0.3em 0; }
+        .layer-num { color: #00ff88; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <!-- Slide 1: Title -->
+            <section>
+                <h1>How I Built an<br><span class="highlight">AI Operating System</span><br>to Run My Business</h1>
+                <h3>The Full Blueprint</h3>
+            </section>
+
+            <!-- Slide 2: Hook -->
+            <section>
+                <h2>80% of My Business Runs on AI</h2>
+                <p>Every morning at 5am:</p>
+                <ul>
+                    <li>Pulls revenue from Stripe</li>
+                    <li>Scans my calendar</li>
+                    <li>Prepares meeting briefings</li>
+                    <li>Drafts follow-up emails</li>
+                    <li>Updates sales tracker</li>
+                    <li>Monitors content pipeline</li>
+                </ul>
+                <p><span class="highlight">While I'm still asleep.</span></p>
+                <div class="timestamp">0:00 - 1:00</div>
+            </section>
+
+            <!-- Slide 3: The Frankenstein Problem -->
+            <section>
+                <h2>The Frankenstein Problem</h2>
+                <ul>
+                    <li>"The AI didn't have enough context."</li>
+                    <li>"The workflow failed silently."</li>
+                    <li>"It did the wrong thing because it didn't know about X."</li>
+                </ul>
+                <p><span class="highlight">That's chaos with a fancy name.</span></p>
+                <div class="timestamp">1:00 - 2:30</div>
+            </section>
+
+            <!-- Slide 4: Why Systems Fail -->
+            <section>
+                <h2>Why Most AI Systems Fail</h2>
+                <ul>
+                    <li>Single-purpose bots with no shared context</li>
+                    <li>Each tool operates in isolation</li>
+                    <li>When one thing changes, everything breaks</li>
+                </ul>
+                <p class="quote">"An agency is all about lifetime value - the more deeply embedded you get, the harder it is for them to leave." - Jordan Platten</p>
+                <div class="timestamp">4:30 - 6:30</div>
+            </section>
+
+            <!-- Slide 5: Roadmap -->
+            <section>
+                <h2>What You'll Learn</h2>
+                <ol>
+                    <li>The <span class="highlight">5 layers</span> every AI OS needs (most only build 1)</li>
+                    <li>How to give your AI <strong>real context</strong></li>
+                    <li>The specific tools and integrations</li>
+                    <li>Live walkthrough of my system</li>
+                </ol>
+                <div class="timestamp">3:30 - 4:00</div>
+            </section>
+
+            <!-- Slide 6: 5 Layers Overview -->
+            <section>
+                <h2>The 5-Layer Architecture</h2>
+                <div class="layer"><span class="layer-num">5.</span> Communication Layer - the interface</div>
+                <div class="layer"><span class="layer-num">4.</span> Intelligence Layer - the brain</div>
+                <div class="layer"><span class="layer-num">3.</span> Tool Harness - the capabilities</div>
+                <div class="layer"><span class="layer-num">2.</span> Data OS - the integrations</div>
+                <div class="layer"><span class="layer-num">1.</span> Context OS - the foundation</div>
+                <p><em>Most people only build 1 or 2. That's why their systems break.</em></p>
+                <div class="timestamp">6:30 - 7:30</div>
+            </section>
+
+            <!-- Slide 7: Layer 1 -->
+            <section>
+                <h2>Layer 1: Context OS</h2>
+                <p>Your AI's memory and understanding</p>
+                <ul>
+                    <li><strong>claude.md</strong> - 20-30 line orientation doc</li>
+                    <li><strong>/context folder</strong> - business, strategy, clients, SOPs</li>
+                    <li><strong>/memory folder</strong> - persistent learnings, feedback, decisions</li>
+                </ul>
+                <p class="quote">"Point, don't dump." - Liam Ottley</p>
+                <div class="timestamp">7:30 - 10:00</div>
+            </section>
+
+            <!-- Slide 8: Layer 2 -->
+            <section>
+                <h2>Layer 2: Data OS</h2>
+                <p>All business data in one accessible layer</p>
+                <ul>
+                    <li>Revenue from Stripe</li>
+                    <li>Calendar from Google</li>
+                    <li>Pipeline from CRM</li>
+                    <li>Content metrics from socials</li>
+                </ul>
+                <p><span class="highlight">Live data, not stale exports.</span></p>
+                <div class="timestamp">10:00 - 12:00</div>
+            </section>
+
+            <!-- Slide 9: Layer 3 -->
+            <section>
+                <h2>Layer 3: Tool Harness</h2>
+                <p>Your AI's ability to take action</p>
+                <ul>
+                    <li>MCP servers for external tools</li>
+                    <li>n8n workflows for complex automations</li>
+                    <li>API wrappers for unsupported services</li>
+                </ul>
+                <p class="quote">"The tools we're using today will look primitive in 6 months." - Jordan Platten</p>
+                <div class="timestamp">12:00 - 14:00</div>
+            </section>
+
+            <!-- Slide 10: Layer 4 -->
+            <section>
+                <h2>Layer 4: Intelligence Layer</h2>
+                <p>Where Claude Code lives</p>
+                <ul>
+                    <li>Context + Data + Tools = Decisions</li>
+                    <li>Prompt engineering for specific tasks</li>
+                    <li>Skill files for repeatable workflows</li>
+                </ul>
+                <p><em>Without the other layers, this is just a chatbot.<br><span class="highlight">With them, it's an operating system.</span></em></p>
+                <div class="timestamp">14:00 - 16:00</div>
+            </section>
+
+            <!-- Slide 11: Layer 5 -->
+            <section>
+                <h2>Layer 5: Communication Layer</h2>
+                <p>How you interact with your AI OS</p>
+                <ul>
+                    <li>Telegram bot for mobile access</li>
+                    <li>Scheduled tasks that run without you</li>
+                    <li>Alerts when things need attention</li>
+                </ul>
+                <p><span class="highlight">The front door to your entire system.</span></p>
+                <div class="timestamp">16:00 - 17:30</div>
+            </section>
+
+            <!-- Slide 12: My Tech Stack -->
+            <section>
+                <h2>My Exact Tech Stack</h2>
+                <ul>
+                    <li><strong>Brain:</strong> Claude Code (Opus model)</li>
+                    <li><strong>Gateway:</strong> Grammy + Bun for Telegram</li>
+                    <li><strong>MCP Servers:</strong> Google Calendar, GHL, Stripe, Airtable, n8n, Trello, Notion</li>
+                    <li><strong>Fallbacks:</strong> Shell helpers for APIs without MCP</li>
+                    <li><strong>Scheduler:</strong> Cron for timed tasks</li>
+                </ul>
+                <div class="timestamp">17:30 - 20:00</div>
+            </section>
+
+            <!-- Slide 13: Specialist Agents -->
+            <section>
+                <h2>6 Specialist Agents</h2>
+                <ul>
+                    <li><strong>General</strong> - daily ops</li>
+                    <li><strong>LinkedIn</strong> - posts, engagement</li>
+                    <li><strong>YouTube</strong> - scripts, thumbnails</li>
+                    <li><strong>Newsletter</strong> - Beehiiv content</li>
+                    <li><strong>Skool</strong> - community posts</li>
+                    <li><strong>Accountant</strong> - revenue tracking</li>
+                    <li><strong>Strategy</strong> - planning, priorities</li>
+                </ul>
+                <p><em>Each agent has scoped context and tools.</em></p>
+                <div class="timestamp">17:30 - 20:00</div>
+            </section>
+
+            <!-- Slide 14: Morning Intelligence -->
+            <section>
+                <h2>Morning Intelligence - 5am Daily</h2>
+                <ul>
+                    <li>Stripe MRR + failed payments</li>
+                    <li>Today's meetings from both calendars</li>
+                    <li>Per meeting: CRM contact, history, transcripts</li>
+                    <li>Pipeline - stale deals flagged</li>
+                    <li>Last 20 emails categorised</li>
+                    <li>Content launch queue count</li>
+                </ul>
+                <p><span class="highlight">One Telegram message. Everything I need.</span></p>
+                <div class="timestamp">17:30 - 20:00</div>
+            </section>
+
+            <!-- Slide 15: Live Demo -->
+            <section>
+                <h2>Live Walkthrough</h2>
+                <ul>
+                    <li>Morning Intelligence arriving</li>
+                    <li>Meeting prep output</li>
+                    <li>Revenue query</li>
+                    <li>Content pipeline status</li>
+                </ul>
+                <p class="quote">"This isn't staged. This is my actual system processing my actual day."</p>
+                <div class="timestamp">20:00 - 22:00</div>
+            </section>
+
+            <!-- Slide 16: 4-Week Plan -->
+            <section>
+                <h2>4-Week Implementation Path</h2>
+                <div style="font-size: 0.85em;">
+                    <p><strong>Week 1:</strong> Context Layer - claude.md, /context, skill files</p>
+                    <p><strong>Week 2:</strong> Data Layer - CRM, payments, calendar connected</p>
+                    <p><strong>Week 3:</strong> Tool Layer - MCP servers, automated workflows</p>
+                    <p><strong>Week 4:</strong> Communication Layer - interface, schedules, alerts</p>
+                </div>
+                <p class="quote">"Liam Ottley automated 70% of his business in 30 days."</p>
+                <div class="timestamp">22:00 - 24:00</div>
+            </section>
+
+            <!-- Slide 17: Results -->
+            <section>
+                <h2>What Changed</h2>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.8em; text-align: center; font-size: 0.9em;">
+                    <div><span class="stat">0</span><br><span class="stat-label">Morning Prep (was 45min)</span></div>
+                    <div><span class="stat">Same Day</span><br><span class="stat-label">Follow-ups (was 2-3 days)</span></div>
+                    <div><span class="stat">Real-time</span><br><span class="stat-label">Pipeline (was weekly)</span></div>
+                    <div><span class="stat">4</span><br><span class="stat-label">Platforms Automated</span></div>
+                </div>
+                <div class="timestamp">24:00 - 25:00</div>
+            </section>
+
+            <!-- Slide 18: The Real Win -->
+            <section>
+                <h2>The Real Win</h2>
+                <ul>
+                    <li>Removed cognitive load</li>
+                    <li>Wake up knowing what needs attention</li>
+                    <li>Faster decisions - context always loaded</li>
+                    <li>System learns from corrections</li>
+                </ul>
+                <p class="quote">"Claude Code isn't a coding tool - it's an AI Operating System any founder can use."</p>
+                <div class="timestamp">24:00 - 25:00</div>
+            </section>
+
+            <!-- Slide 19: Valuation -->
+            <section>
+                <h2>Tech-Enabled Business</h2>
+                <p class="quote">"When you build systems like this, your agency isn't a service business anymore. You're a tech-enabled business." - Jordan Platten</p>
+                <p><span class="highlight">5-8x revenue</span> vs 3-5x EBITDA</p>
+                <div class="timestamp">22:00 - 24:00</div>
+            </section>
+
+            <!-- Slide 20: CTA -->
+            <section>
+                <h2>Want This System?</h2>
+                <p>Book a free intro call</p>
+                <p>I'll walk through your setup and show you where an AI OS has the biggest impact.</p>
+                <p><span class="highlight">No pressure. No fluff. Just a clear plan.</span></p>
+                <div class="timestamp">25:00 - 26:00</div>
+            </section>
+
+            <!-- Slide 21: End -->
+            <section>
+                <h1>Subscribe for more AI automation content</h1>
+                <h3>@RahulJindal</h3>
+            </section>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.1/dist/reveal.min.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            controls: true,
+            progress: true,
+            center: true,
+            transition: 'slide'
+        });
+    </script>
+</body>
+</html>
